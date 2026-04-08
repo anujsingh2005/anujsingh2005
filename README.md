@@ -34,17 +34,25 @@ GitHub • VS Code • Postman • MySQL • TensorFlow • OpenCV
 
 | 🧠 Project | 📝 Description | 💻 Tech Stack |
 |-----------|----------------|---------------|
-| **WorkersHire** | Platform connecting blue-collar workers with employers | HTML, CSS, JavaScript |
-| **MessageHub** | Desktop messenger app with Gmail-like features | C++ |
-| **Grade Calculator** | Tool for CGPA and percentage calculation | C++ |
-| **Face & Emotion Detection System** | Real-time ML-based detection | Python, OpenCV, TensorFlow |
-
+| **RoomBookify** | Full-stack accommodation booking platform with authentication, booking system, map-based discovery, and liveability reviews | React, Tailwind CSS, Node.js, Express, MySQL |
+| **JobHunt** | Full-stack job portal for job seekers and employers with authentication and application tracking | React, Tailwind CSS, Spring Boot |
+| **AI Resume Builder** | AI-powered resume generation platform with dynamic templates and real-time preview | MERN Stack |
+| **Blood Donation Management System** | Platform to manage donors, recipients, and blood requests with search and filtering | MERN Stack |
+| **Face & Emotion Detection System** | Real-time emotion detection using machine learning models | Python, OpenCV, TensorFlow |
 ---
 
 ## 🏆 Achievements
-- 🥇 **National Champion** – Quiz Competition (Vidya Bharti Akhil Bhartiya Shiksha Sansthan)  
-- 🧪 **Co-Author:** *Green Synthesis of ZnO Nanoparticles Using E. cardamomum and Zinc Nitrate Precursor*  
-  Published in **RSC Advances (Royal Society of Chemistry), May 2025**
+- 🥇 **National Champion** – Quiz Competition (Vidya Bharti Akhil Bhartiya Shiksha Sansthan)
+
+- 🧪 **Published Research Papers:**
+  - *Green Synthesis of ZnO Nanoparticles Using E. cardamomum and Zinc Nitrate Precursor*  
+    → Published in **RSC Advances (Royal Society of Chemistry), 2025**
+  - *CodeXpress: Realtime Collaborative Environment*  
+    → Presented & Published at **IEEE ICCPCT 2025 Conference**
+
+- 📜 **Patents Published:**
+  - *Intelligent Food Management and Hygiene System* (Application No: 20251113794)
+  - *Touch-Free Motorized IV Drip Clamp With Integrated Proximity Sensor* (Application No: 202511122585)
 
 ---
 
